@@ -16,11 +16,9 @@ layout: default
 
 ----
 
-- Software engineer focused on building high-impact automation platforms for cloud, compute, and large-scale log analysis workflows.
-- Strong Golang, Python, Linux, API design, and distributed systems foundation with hands-on ownership of production backend and web platforms.
-- Proven record of improving system performance, including 98% response-time reduction and 60% reduction in engineering analysis effort through GoParseIt.
-- Experienced in async processing, concurrent archive extraction, session-based workflows, telemetry, enterprise authentication, and AI-assisted analysis systems.
-- Active builder of agentic AI and MCP-based workflows that convert complex operational data into structured engineering insights.
+- Senior Software Engineer building high-performance automation platforms for cloud, compute, and large scale systems.
+- Strong Golang, Python, Linux, API design, and distributed systems foundation with production ownership of backend and web platforms.
+- Delivered measurable impact through 98% faster response times and 60% less engineering analysis effort, with active work in agentic AI and MCP workflows.
 
 ----
 
@@ -48,6 +46,13 @@ layout: default
 ### Experience
 
 ----
+
+#### Cisco Systems Inc | Senior Software Engineer - I | November 2026 – Present
+
+- Designed and developed an AI agent for a multi-agent system on the Cisco IQ Agentic Platform, scaling Methods of Procedure (MoP) generation workflows.
+- Built backend APIs and multi-client interfaces for web and Linux platforms, enabling consistent access across environments.
+- Designed PostgreSQL schemas to capture application use cases and support high-concurrency read/write workloads.
+- Designed and developed a device execution engine to interact with Cisco networking platforms, including switches and routers.
 
 #### Cisco Systems Inc | Software Engineer – II | June 2025 – November 2026
 
